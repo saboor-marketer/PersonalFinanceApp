@@ -1,0 +1,360 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "name": "Ham House",
+      "category": "Entertainment",
+      "date": "2024-01-15",
+      "amount": -32.50,
+      "recurring": false
+    },
+    {
+      "id": 2,
+      "name": "Netflix",
+      "category": "Entertainment",
+      "date": "2024-01-14",
+      "amount": -15.99,
+      "recurring": true
+    },
+    {
+      "id": 3,
+      "name": "Grocery Store",
+      "category": "Food",
+      "date": "2024-01-13",
+      "amount": -85.20,
+      "recurring": false
+    },
+    {
+      "id": 4,
+      "name": "Electric Bill",
+      "category": "Bills",
+      "date": "2024-01-12",
+      "amount": -120.00,
+      "recurring": true
+    },
+    {
+      "id": 5,
+      "name": "Salary",
+      "category": "Income",
+      "date": "2024-01-10",
+      "amount": 4500.00,
+      "recurring": true
+    },
+    {
+      "id": 6,
+      "name": "Coffee Shop",
+      "category": "Food",
+      "date": "2024-01-11",
+      "amount": -4.50,
+      "recurring": false
+    },
+    {
+      "id": 7,
+      "name": "Gas Station",
+      "category": "Transportation",
+      "date": "2024-01-10",
+      "amount": -45.00,
+      "recurring": false
+    },
+    {
+      "id": 8,
+      "name": "Amazon",
+      "category": "Shopping",
+      "date": "2024-01-09",
+      "amount": -67.99,
+      "recurring": false
+    },
+    {
+      "id": 9,
+      "name": "Gym Membership",
+      "category": "Health",
+      "date": "2024-01-08",
+      "amount": -29.99,
+      "recurring": true
+    },
+    {
+      "id": 10,
+      "name": "Restaurant",
+      "category": "Food",
+      "date": "2024-01-07",
+      "amount": -52.30,
+      "recurring": false
+    },
+    {
+      "id": 11,
+      "name": "Phone Bill",
+      "category": "Bills",
+      "date": "2024-01-06",
+      "amount": -65.00,
+      "recurring": true
+    },
+    {
+      "id": 12,
+      "name": "Freelance Work",
+      "category": "Income",
+      "date": "2024-01-05",
+      "amount": 350.00,
+      "recurring": false
+    },
+    {
+      "id": 13,
+      "name": "Movie Theater",
+      "category": "Entertainment",
+      "date": "2024-01-04",
+      "amount": -18.00,
+      "recurring": false
+    },
+    {
+      "id": 14,
+      "name": "Uber",
+      "category": "Transportation",
+      "date": "2024-01-03",
+      "amount": -12.50,
+      "recurring": false
+    },
+    {
+      "id": 15,
+      "name": "Pharmacy",
+      "category": "Health",
+      "date": "2024-01-02",
+      "amount": -23.45,
+      "recurring": false
+    },
+    {
+      "id": 16,
+      "name": "Internet Bill",
+      "category": "Bills",
+      "date": "2024-01-01",
+      "amount": -59.99,
+      "recurring": true
+    },
+    {
+      "id": 17,
+      "name": "Clothing Store",
+      "category": "Shopping",
+      "date": "2023-12-31",
+      "amount": -89.99,
+      "recurring": false
+    },
+    {
+      "id": 18,
+      "name": "Spotify",
+      "category": "Entertainment",
+      "date": "2023-12-30",
+      "amount": -9.99,
+      "recurring": true
+    },
+    {
+      "id": 19,
+      "name": "Fast Food",
+      "category": "Food",
+      "date": "2023-12-29",
+      "amount": -15.75,
+      "recurring": false
+    },
+    {
+      "id": 20,
+      "name": "Bus Pass",
+      "category": "Transportation",
+      "date": "2023-12-28",
+      "amount": -55.00,
+      "recurring": true
+    },
+    {
+      "id": 21,
+      "name": "Book Store",
+      "category": "Shopping",
+      "date": "2023-12-27",
+      "amount": -34.50,
+      "recurring": false
+    },
+    {
+      "id": 22,
+      "name": "Doctor Visit",
+      "category": "Health",
+      "date": "2023-12-26",
+      "amount": -75.00,
+      "recurring": false
+    },
+    {
+      "id": 23,
+      "name": "Water Bill",
+      "category": "Bills",
+      "date": "2023-12-25",
+      "amount": -35.00,
+      "recurring": true
+    },
+    {
+      "id": 24,
+      "name": "Concert Tickets",
+      "category": "Entertainment",
+      "date": "2023-12-24",
+      "amount": -120.00,
+      "recurring": false
+    },
+    {
+      "id": 25,
+      "name": "Bonus",
+      "category": "Income",
+      "date": "2023-12-23",
+      "amount": 1000.00,
+      "recurring": false
+    }
+  ],
+  "budgets": [
+    {
+      "id": 1,
+      "category": "Food",
+      "limit": 500,
+      "spent": 157.75,
+      "theme": "green"
+    },
+    {
+      "id": 2,
+      "category": "Entertainment",
+      "limit": 200,
+      "spent": 76.48,
+      "theme": "purple"
+    },
+    {
+      "id": 3,
+      "category": "Transportation",
+      "limit": 150,
+      "spent": 112.50,
+      "theme": "orange"
+    },
+    {
+      "id": 4,
+      "category": "Shopping",
+      "limit": 300,
+      "spent": 192.48,
+      "theme": "pink"
+    },
+    {
+      "id": 5,
+      "category": "Health",
+      "limit": 200,
+      "spent": 128.44,
+      "theme": "blue"
+    }
+  ],
+  "pots": [
+    {
+      "id": 1,
+      "name": "Emergency Fund",
+      "target": 10000,
+      "saved": 6500,
+      "theme": "green"
+    },
+    {
+      "id": 2,
+      "name": "Vacation",
+      "target": 3000,
+      "saved": 1200,
+      "theme": "blue"
+    },
+    {
+      "id": 3,
+      "name": "New Car",
+      "target": 15000,
+      "saved": 4500,
+      "theme": "purple"
+    },
+    {
+      "id": 4,
+      "name": "Home Improvement",
+      "target": 5000,
+      "saved": 2800,
+      "theme": "orange"
+    },
+    {
+      "id": 5,
+      "name": "Christmas Gifts",
+      "target": 1000,
+      "saved": 350,
+      "theme": "pink"
+    }
+  ],
+  "recurringBills": [
+    {
+      "id": 1,
+      "name": "Netflix",
+      "amount": 15.99,
+      "frequency": "Monthly",
+      "nextDueDate": "2024-02-14",
+      "paidThisMonth": true
+    },
+    {
+      "id": 2,
+      "name": "Electric Bill",
+      "amount": 120.00,
+      "frequency": "Monthly",
+      "nextDueDate": "2024-02-12",
+      "paidThisMonth": true
+    },
+    {
+      "id": 3,
+      "name": "Gym Membership",
+      "amount": 29.99,
+      "frequency": "Monthly",
+      "nextDueDate": "2024-02-08",
+      "paidThisMonth": true
+    },
+    {
+      "id": 4,
+      "name": "Phone Bill",
+      "amount": 65.00,
+      "frequency": "Monthly",
+      "nextDueDate": "2024-02-06",
+      "paidThisMonth": true
+    },
+    {
+      "id": 5,
+      "name": "Internet Bill",
+      "amount": 59.99,
+      "frequency": "Monthly",
+      "nextDueDate": "2024-02-01",
+      "paidThisMonth": true
+    },
+    {
+      "id": 6,
+      "name": "Spotify",
+      "amount": 9.99,
+      "frequency": "Monthly",
+      "nextDueDate": "2024-01-30",
+      "paidThisMonth": false
+    },
+    {
+      "id": 7,
+      "name": "Bus Pass",
+      "amount": 55.00,
+      "frequency": "Monthly",
+      "nextDueDate": "2024-01-28",
+      "paidThisMonth": true
+    },
+    {
+      "id": 8,
+      "name": "Water Bill",
+      "amount": 35.00,
+      "frequency": "Monthly",
+      "nextDueDate": "2024-01-25",
+      "paidThisMonth": false
+    },
+    {
+      "id": 9,
+      "name": "Car Insurance",
+      "amount": 150.00,
+      "frequency": "Monthly",
+      "nextDueDate": "2024-01-20",
+      "paidThisMonth": true
+    },
+    {
+      "id": 10,
+      "name": "Rent",
+      "amount": 1200.00,
+      "frequency": "Monthly",
+      "nextDueDate": "2024-02-01",
+      "paidThisMonth": false
+    }
+  ]
+}

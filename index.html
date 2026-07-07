@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Finance App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" role="navigation" aria-label="Main navigation">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="#1E1E1E"/>
+                    <path d="M16 8L24 16L16 24L8 16L16 8Z" fill="#6B7280"/>
+                </svg>
+                <span>Finance</span>
+            </div>
+            <ul class="nav-links">
+                <li>
+                    <button class="nav-link active" data-page="overview" aria-current="page" tabindex="0">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2 10C2 5.58172 5.58172 2 10 2C14.4183 2 18 5.58172 18 10C18 14.4183 14.4183 18 10 18C5.58172 18 2 14.4183 2 10Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M10 6V10L13 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        Overview
+                    </button>
+                </li>
+                <li>
+                    <button class="nav-link" data-page="transactions" tabindex="0">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2 10H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M12 4L18 10L12 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Transactions
+                    </button>
+                </li>
+                <li>
+                    <button class="nav-link" data-page="budgets" tabindex="0">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2 7H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M2 13H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M2 4V16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        Budgets
+                    </button>
+                </li>
+                <li>
+                    <button class="nav-link" data-page="pots" tabindex="0">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 4H15C16.1046 4 17 4.89543 17 6V14C17 15.1046 16.1046 16 15 16H5C3.89543 16 3 15.1046 3 14V6C3 4.89543 3.89543 4 5 4Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M3 8H17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        Pots
+                    </button>
+                </li>
+                <li>
+                    <button class="nav-link" data-page="recurring" tabindex="0">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 2C5.58172 2 2 5.58172 2 10C2 14.4183 5.58172 18 10 18C14.4183 18 18 14.4183 18 10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M14 6H18V2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M18 6L14 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Recurring Bills
+                    </button>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Overview Page -->
+            <section id="overview" class="page active">
+                <div class="page-header">
+                    <h1>Overview</h1>
+                    <p class="subtitle">Your financial summary at a glance</p>
+                </div>
+                
+                <div class="overview-grid">
+                    <!-- Balance Card -->
+                    <div class="balance-card">
+                        <div class="balance-header">
+                            <span class="balance-label">Total Balance</span>
+                            <button class="icon-btn" aria-label="More options" tabindex="0">
+                                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="10" cy="10" r="2" fill="currentColor"/>
+                                    <circle cx="10" cy="4" r="2" fill="currentColor"/>
+                                    <circle cx="10" cy="16" r="2" fill="currentColor"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="balance-amount" id="totalBalance">$0.00</div>
+                        <div class="balance-trend">
+                            <span class="trend-icon positive">↑</span>
+                            <span class="trend-value" id="balanceTrend">+2.4%</span>
+                            <span class="trend-period">this month</span>
+                        </div>
+                    </div>
+
+                    <!-- Quick Stats -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon income">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 5V19M12 5L7 10M12 5L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Total Income</span>
+                                <span class="stat-value" id="totalIncome">$0.00</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon expense">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 19V5M12 19L7 14M12 19L17 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Total Expenses</span>
+                                <span class="stat-value" id="totalExpenses">$0.00</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon savings">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-label">Total Savings</span>
+                                <span class="stat-value" id="totalSavings">$0.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Transactions -->
+                    <div class="recent-transactions">
+                        <div class="section-header">
+                            <h2>Recent Transactions</h2>
+                            <button class="text-btn" data-page="transactions" tabindex="0">View All</button>
+                        </div>
+                        <div class="transactions-list" id="recentTransactions"></div>
+                    </div>
+
+                    <!-- Budget Overview -->
+                    <div class="budget-overview">
+                        <div class="section-header">
+                            <h2>Budget Overview</h2>
+                            <button class="text-btn" data-page="budgets" tabindex="0">View All</button>
+                        </div>
+                        <div class="budget-cards" id="budgetOverview"></div>
+                    </div>
+
+                    <!-- Pots Overview -->
+                    <div class="pots-overview">
+                        <div class="section-header">
+                            <h2>Your Pots</h2>
+                            <button class="text-btn" data-page="pots" tabindex="0">View All</button>
+                        </div>
+                        <div class="pots-cards" id="potsOverview"></div>
+                    </div>
+
+                    <!-- Upcoming Bills -->
+                    <div class="upcoming-bills">
+                        <div class="section-header">
+                            <h2>Upcoming Bills</h2>
+                            <button class="text-btn" data-page="recurring" tabindex="0">View All</button>
+                        </div>
+                        <div class="bills-list" id="upcomingBills"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Transactions Page -->
+            <section id="transactions" class="page">
+                <div class="page-header">
+                    <h1>Transactions</h1>
+                    <p class="subtitle">View and manage all your transactions</p>
+                </div>
+
+                <div class="transactions-controls">
+                    <div class="search-bar">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/>
+                            <path d="M13 13L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <input type="text" id="transactionSearch" placeholder="Search transactions..." aria-label="Search transactions" tabindex="0">
+                    </div>
+                    <div class="filter-controls">
+                        <select id="categoryFilter" aria-label="Filter by category" tabindex="0">
+                            <option value="">All Categories</option>
+                            <option value="Income">Income</option>
+                            <option value="Food">Food</option>
+                            <option value="Entertainment">Entertainment</option>
+                            <option value="Transportation">Transportation</option>
+                            <option value="Shopping">Shopping</option>
+                            <option value="Health">Health</option>
+                            <option value="Bills">Bills</option>
+                        </select>
+                        <select id="sortFilter" aria-label="Sort transactions" tabindex="0">
+                            <option value="date-desc">Newest First</option>
+                            <option value="date-asc">Oldest First</option>
+                            <option value="amount-desc">Highest Amount</option>
+                            <option value="amount-asc">Lowest Amount</option>
+                            <option value="name-asc">A-Z</option>
+                            <option value="name-desc">Z-A</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="transactions-table-container">
+                    <table class="transactions-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Transaction</th>
+                                <th scope="col">Category</th>
+                                <th scope="col">Date</th>
+                                <th scope="col">Amount</th>
+                                <th scope="col">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="transactionsTableBody"></tbody>
+                    </table>
+                </div>
+
+                <div class="pagination">
+                    <button class="pagination-btn" id="prevPage" disabled tabindex="0">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Previous
+                    </button>
+                    <div class="page-info">
+                        <span id="currentPage">1</span> of <span id="totalPages">1</span>
+                    </div>
+                    <button class="pagination-btn" id="nextPage" tabindex="0">
+                        Next
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Budgets Page -->
+            <section id="budgets" class="page">
+                <div class="page-header">
+                    <h1>Budgets</h1>
+                    <p class="subtitle">Set and track your spending limits</p>
+                </div>
+
+                <div class="budgets-header">
+                    <button class="btn btn-primary" id="addBudgetBtn" tabindex="0">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 5V15M5 10H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        Add New Budget
+                    </button>
+                </div>
+
+                <div class="budgets-grid" id="budgetsGrid"></div>
+            </section>
+
+            <!-- Pots Page -->
+            <section id="pots" class="page">
+                <div class="page-header">
+                    <h1>Pots</h1>
+                    <p class="subtitle">Save money for your goals</p>
+                </div>
+
+                <div class="pots-header">
+                    <button class="btn btn-primary" id="addPotBtn" tabindex="0">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 5V15M5 10H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        Add New Pot
+                    </button>
+                </div>
+
+                <div class="pots-grid" id="potsGrid"></div>
+            </section>
+
+            <!-- Recurring Bills Page -->
+            <section id="recurring" class="page">
+                <div class="page-header">
+                    <h1>Recurring Bills</h1>
+                    <p class="subtitle">Track your recurring payments</p>
+                </div>
+
+                <div class="bills-controls">
+                    <div class="search-bar">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/>
+                            <path d="M13 13L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <input type="text" id="billsSearch" placeholder="Search bills..." aria-label="Search bills" tabindex="0">
+                    </div>
+                    <select id="billsSort" aria-label="Sort bills" tabindex="0">
+                        <option value="date-asc">Due Soon</option>
+                        <option value="date-desc">Due Later</option>
+                        <option value="amount-desc">Highest Amount</option>
+                        <option value="amount-asc">Lowest Amount</option>
+                        <option value="name-asc">A-Z</option>
+                    </select>
+                </div>
+
+                <div class="bills-grid" id="billsGrid"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal Container -->
+    <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+        <div class="modal" id="modal" role="dialog" aria-modal="true">
+            <div class="modal-header">
+                <h2 id="modalTitle">Modal Title</h2>
+                <button class="modal-close" id="modalClose" aria-label="Close modal" tabindex="0">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
